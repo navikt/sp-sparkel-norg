@@ -1,6 +1,8 @@
-# sparkel-norg [![Bygg og deploy main](https://github.com/navikt/helse-sparkel-norg/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/helse-sparkel-norg/actions/workflows/main.yml)
+# sparkel-norg [![Bygg og deploy main](https://github.com/navikt/sp-sparkel-norg/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/sp-sparkel-norg/actions/workflows/main.yml)
 
 Finner hvilket Nav-kontor som er behandlende enhet for en person.
+
+Imaget heter `sp-sparkel-norg` som repoet, men Nais-applikasjonen heter av historiske grunner `sparkel-norg` og ikke `sp-sparkel-norg`.
 
 ## Hva appen gjør
 
@@ -17,7 +19,7 @@ Hvis Norg ikke finner et kontor, svarer appen på behovet med Nav-kontoret for o
 
 ## Historikk
 
-Denne appen var tidligere en del av monorepoet [sparkel](https://github.com/navikt/helse-sparkelapper). Repoet er en
+Denne appen var tidligere en del av monorepoet [sparkel](https://github.com/navikt/sp-sparkel). Repoet er en
 kopi av sparkelapper-repoet, så det er historikk (inkludert for de andre modulene i sparkelapper) tilbake til da koden
 ble kopiert inn i sparkelapper. Den ble kopiert fra repoet som nå
 heter https://github.com/navikt/helse-sparkel-norg-old.

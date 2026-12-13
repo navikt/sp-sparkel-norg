@@ -1,5 +1,3 @@
-group = "no.nav.helse.sparkel"
-
 plugins {
     alias(libs.plugins.sykepenger.deployable)
 }
@@ -14,7 +12,7 @@ dependencies {
     implementation(libs.tbdLibs.speedClient)
     implementation(libs.bundles.ktor.client)
     implementation(libs.bundles.ktor.server)
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
 
     testImplementation(libs.mockk)
     testImplementation(libs.wiremock)
